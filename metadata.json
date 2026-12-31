@@ -1,0 +1,6 @@
+{
+  "name": "Nordkapp Rally 3D",
+  "description": "Jogo de rali na neve 3D realista com carros personalizáveis, física de drift, gráficos avançados e controles táteis precisos para mobile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
